@@ -27,7 +27,7 @@ spring:
     port: 5672
     username: "guest"
     password: "guest"
-
+#management related API's, * means all the endpoints are exposed, which includes refresh
 management:
   endpoints:
     web:

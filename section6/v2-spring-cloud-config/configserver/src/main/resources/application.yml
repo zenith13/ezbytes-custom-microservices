@@ -11,11 +11,13 @@ spring:
           # search-locations: classpath:/config
           # search-locations: "file:///Users//eazybytes//Documents//config"
         git:
-          uri: "https://github.com/eazybytes/eazybytes-config.git"
+          uri: "https://github.com/zenith13/ezbytes-custom-microservice-config.git"
           default-label: main
           timeout: 5
           clone-on-start: true
           force-pull: true
+          username: "zenith13"
+          password: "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"
         monitor:
           validation-filter-enabled: false
 
